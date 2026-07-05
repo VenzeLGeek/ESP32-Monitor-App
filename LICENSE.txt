@@ -1,0 +1,19 @@
+Copyright (c) 2026 Yan Kasabutski. All rights reserved.
+
+This repository and its contents (source code, firmware, documentation and
+images) are the intellectual property of Yan Kasabutski.
+
+The code is published for portfolio and demonstration purposes only.
+
+You MAY:
+  - View and read the code.
+  - Reference it when evaluating the author for employment or collaboration.
+
+You MAY NOT, without prior written permission from the author:
+  - Copy, reuse, modify, redistribute or republish the code, in whole or in part.
+  - Use the code or any part of it in your own projects, products or services,
+    whether commercial or non-commercial.
+
+No open-source license is granted. All rights are reserved by the author.
+
+Contact: yan6050773@gmail.com
